@@ -22,4 +22,7 @@ interface PatientDao {
 
     @Query("SELECT * FROM patients WHERE name LIKE '%' || :text || '%' ORDER BY name")
     suspend fun search(text: String): List<Patient>
+
+    @Query("SELECT * FROM patients WHERE id = :id")
+    suspend fun getById(id: Int): Patient?
 }
