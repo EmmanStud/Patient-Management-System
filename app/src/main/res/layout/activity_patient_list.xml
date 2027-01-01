@@ -24,4 +24,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Register Patient" />
+
+    <Button
+        android:id="@+id/btnDoctors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Doctors" />
 </LinearLayout>

@@ -23,6 +23,10 @@ class PatientListActivity : AppCompatActivity() {
             startActivity(Intent(this, AddPatientActivity::class.java))
         }
         binding?.etSearch?.doAfterTextChanged { loadPatients() }
+
+        binding?.btnDoctors?.setOnClickListener {
+            startActivity(Intent(this, DoctorListActivity::class.java))
+        }
     }
 
     override fun onResume() {

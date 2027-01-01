@@ -40,6 +40,14 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".activity.AddDoctorActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.DoctorListActivity"
+            android:exported="false" />
+
 
     </application>
 
