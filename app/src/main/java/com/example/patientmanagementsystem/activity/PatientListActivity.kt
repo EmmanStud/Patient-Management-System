@@ -27,6 +27,14 @@ class PatientListActivity : AppCompatActivity() {
         binding?.btnDoctors?.setOnClickListener {
             startActivity(Intent(this, DoctorListActivity::class.java))
         }
+
+        binding?.btnBook?.setOnClickListener {
+            startActivity(Intent(this, AddAppointmentActivity::class.java))
+        }
+
+        binding?.btnAppointments?.setOnClickListener {
+            startActivity(Intent(this, AppointmentListActivity::class.java))
+        }
     }
 
     override fun onResume() {

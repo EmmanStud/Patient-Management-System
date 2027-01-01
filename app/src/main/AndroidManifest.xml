@@ -48,6 +48,14 @@
             android:name=".activity.DoctorListActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".activity.AddAppointmentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.AppointmentListActivity"
+            android:exported="false" />
+
 
     </application>
 
